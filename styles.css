@@ -131,3 +131,10 @@ h1 {
 #msg-error:not(:empty) {
     display: block;
 }
+
+input:disabled {
+    color: #333 !important;
+    background-color: #fafafa;
+    opacity: 1;
+    -webkit-text-fill-color: #333;
+}
