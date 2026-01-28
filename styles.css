@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte moderna padrão do sistema */
+    font-family: 'Segoe UI', sans-serif;
 }
 
 body {
